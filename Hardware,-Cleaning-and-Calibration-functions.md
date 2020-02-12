@@ -13,7 +13,7 @@ Please note that some older firmware versions may not support 600 DPI scanning.s
 
 To check your firmware version load the scan page on Web GUI then click the "Status". 
 You will see a result like:
-Info > s400w: openSocket(): connected to 192.168.18.33:23
+`Info > s400w: openSocket(): connected to 192.168.18.33:23
 Debug> s400w: sendCommand(20203030): 4
 Debug> s400w: readResponse(10000)
 Debug> s400w: get_version(): IO0a.032
@@ -23,6 +23,6 @@ Info > s400w: openSocket(): connected to 192.168.18.33:23
 Debug> s400w: sendCommand(50006000): 4
 Debug> s400w: readResponse(10000)
 Debug> s400w: get_status(): nopaper
-result: nopaper
+result: nopaper`
 
 There is an included ZIP archive s400wScanners.zip that will explain more about firmware versions, hardware commands, etc. 
