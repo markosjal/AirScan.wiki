@@ -26,3 +26,6 @@ You will see a result like:
 * result: nopaper
 
 There is an included ZIP archive S400wScanners.zip that will explain more about firmware versions, hardware commands, etc. 
+
+Note:
+With the Web GUI and sometimes with SANE the scanner will receive occassional commands thereby keeping it from turning off after the normal 5 minutes. This often works fine but can also result in the scanner becoming unresponsive when trying to start a new scan. If this happens, a power cycle may be required.
