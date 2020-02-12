@@ -1,1 +1,0 @@
-Cleaning and calibration functions are available from the web GUI and available to any logged in user. You should have the original cleaning and calibration sheets provided with your scanner.
