@@ -25,4 +25,4 @@ You will see a result like:
 * Debug> s400w: get_status(): nopaper
 * result: nopaper
 
-There is an included ZIP archive s400wScanners.zip that will explain more about firmware versions, hardware commands, etc. 
+There is an included ZIP archive S400wScanners.zip that will explain more about firmware versions, hardware commands, etc. 
