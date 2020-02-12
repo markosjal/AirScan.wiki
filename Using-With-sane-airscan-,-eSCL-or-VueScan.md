@@ -8,4 +8,4 @@ There are free and commercial programs such as sane-airscan and VueScan that wil
 
 sane-airscan is a SANE back-end that uses an eSCL protocol scanner (or this project, AirScan). More info and downloads: https://github.com/alexpevzner/sane-airscan. The two work together to give you a SANE back-end for these scanners. Together these to packages will gve you SANE compatibility for the s400w scanners supported by AirScan.
 
-It is highly recommended  that you first get AirScan (this project) working buy way of the Web GUI , before trying to implement sane-airscan or Vuescan. 
+It is highly recommended  that you first get AirScan (this project) working by way of the Web GUI , before trying to implement sane-airscan or Vuescan. 
