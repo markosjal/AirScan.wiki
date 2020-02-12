@@ -9,4 +9,4 @@ Welcome to the AirScan wiki!
 
 
 ## AirScan SANE, Vuescan or eSCL usage
-[Using AirScn with sane-airscan, eSCL, or VueScan](https://github.com/markosjal/AirScan/wiki/Using-With-sane-airscan-,-eSCL-or-VueScan)
+[Using AirScan with sane-airscan, eSCL, or VueScan](https://github.com/markosjal/AirScan/wiki/Using-With-sane-airscan-,-eSCL-or-VueScan)
