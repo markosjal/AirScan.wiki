@@ -1,4 +1,4 @@
-AirScan and sane-airscan are two unrelated projects however there are benefits of using them both together on a linux machine. 
+AirScan and sane-airscan are two unrelated projects however there are benefits of using them both together on a linux machine. The main benefit is giving you SANE compatibility for your s400w scanner.
 ![XSane](https://user-images.githubusercontent.com/281916/74394074-6d91d980-4dd1-11ea-8620-19d46b07c947.png)
 ![Simple Scan](https://user-images.githubusercontent.com/281916/74394077-708cca00-4dd1-11ea-80ca-89f343bc9210.png)
 For users with OSX or Windows systems too, you may want to try using this software with VueScan. Vuescan is a commercial product and beyond the scope of this Wiki.
