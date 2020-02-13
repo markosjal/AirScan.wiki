@@ -12,4 +12,4 @@ sane-airscan is a SANE back-end that uses an eSCL protocol scanner (or this proj
 
 It is highly recommended  that you first get AirScan (this project) working by way of the Web GUI , before trying to implement sane-airscan or Vuescan. 
 
-When using with VueScan, or SANE you should turn on the scanner and wait several seconds for it to connect before opening the scanning app. XSane will not open if the the scanner is not deteted , and Simple Scan will appear to load but will not scan even once the scanner becomes available. Simple Scan would need to be restarted. This is because when the scanner is powered off, the software is not responding to eSCL. 
+When using with VueScan, or SANE you should turn on the scanner and wait several seconds for it to connect before opening the scanning app. XSane will not open if the the scanner is not detected , and Simple Scan will appear to load but will not scan even once the scanner becomes available. Simple Scan would need to be restarted. This is because when the scanner is powered off, the software is not responding to eSCL. 
