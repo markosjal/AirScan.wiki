@@ -7,7 +7,7 @@ If your scanner is producing black areas around the scanned image this is likely
 * Scanner Needs Calibration
 * Firmware version of scanner may be very old.
 Please read the scanner manual to understand the proper cleaning process.
-
+![clean and calibrate](https://user-images.githubusercontent.com/281916/74774442-57fd3380-5259-11ea-9879-481fe0c2a83b.png)
 ## Hardware
 Please note that some older firmware versions may not support 600 DPI scanning.s400w command line scanner v1.0-20141122 by bastel
 
