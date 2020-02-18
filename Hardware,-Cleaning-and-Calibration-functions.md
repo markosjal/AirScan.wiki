@@ -1,3 +1,4 @@
+![s400w scanner](https://user-images.githubusercontent.com/281916/74772185-24200f00-5255-11ea-9c2d-ad39bea7a418.jpg)
 ## Cleaning and Calibration
 Cleaning and calibration functions are available from the web GUI and available to any logged in user. You should have the original cleaning and calibration sheets provided with your scanner.
 
