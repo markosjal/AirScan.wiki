@@ -30,4 +30,4 @@ s400w command line scanner v1.0-20141122 by bastel
 There is an included ZIP archive S400wScanners.zip that will explain more about firmware versions, hardware commands, etc. 
 
 Note:
-With the Web GUI and sometimes with SANE the scanner will receive occassional commands thereby keeping it from turning off after the normal 5 minutes. This often works fine but can also result in the scanner becoming unresponsive when trying to start a new scan. If this happens, a power cycle may be required. For a full power cycle it may be necessary to disconnect the charging cable if connected.
+With the Web GUI and sometimes with SANE the scanner will receive occassional commands thereby keeping it from turning off after the normal 5 minutes. This often works fine but can also result in the scanner becoming unresponsive when trying to start a new scan, despite it appearing normal. If this happens, a power cycle may be required. For a full power cycle it may be necessary to disconnect the charging cable if connected.
