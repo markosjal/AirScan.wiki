@@ -9,11 +9,11 @@ If your scanner is producing black areas around the scanned image this is likely
 Please read the scanner manual to understand the proper cleaning process.
 ![clean and calibrate](https://user-images.githubusercontent.com/281916/74774442-57fd3380-5259-11ea-9879-481fe0c2a83b.png)
 ## Hardware
-Please note that some older firmware versions may not support 600 DPI scanning.s400w command line scanner v1.0-20141122 by bastel
-
+Please note that some older firmware versions may not support 600 DPI scanning.
 
 To check your firmware version load the scan page on Web GUI then click the "Status". 
 You will see a result like:
+s400w command line scanner v1.0-20141122 by bastel
 * Info > s400w: openSocket(): connected to 192.168.18.33:23
 * Debug> s400w: sendCommand(20203030): 4
 * Debug> s400w: readResponse(10000)
