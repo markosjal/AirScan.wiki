@@ -1,4 +1,4 @@
-First you will need an account to login. This should be the default web page on your web server. Generally there is a test user by default user/pass Test/test
+First you will need an account to login. This should be the default web page on your web server. Generally there is a test user by default user/pass Test/test or admin/admin
 ![Login screen](https://user-images.githubusercontent.com/281916/74319110-05e17d00-4d44-11ea-8d4e-3903e2bb8ae0.png)
 Once logged in open te Scan page. This is the default page for a non-admin user
 ![Scan Page](https://user-images.githubusercontent.com/281916/74319117-07ab4080-4d44-11ea-97e7-35cb33648cfa.png)
