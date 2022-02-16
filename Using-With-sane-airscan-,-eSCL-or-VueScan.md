@@ -1,3 +1,6 @@
+The page below is no longer being maintained. The AirScan Project mentioned is now available in a new form at http://scannershare.com. The Scanning Web GUI has been removed to simplify use and set - up, and  it is now called AirScanS400W and runs on Linux and MacOS . It makes the scanner not only available to the local machine but to all eSCL compatible devices on the network. see http://scannershare.com  for more info.
+--------------------------------------------------------------------------------------------------------
+
 AirScan and sane-airscan are two unrelated projects however there are benefits of using them both together on a linux machine. The main benefit is giving you SANE compatibility for your s400w scanner.
 ![XSane](https://user-images.githubusercontent.com/281916/74394074-6d91d980-4dd1-11ea-8620-19d46b07c947.png)
 ![Simple Scan](https://user-images.githubusercontent.com/281916/74394077-708cca00-4dd1-11ea-80ca-89f343bc9210.png)
